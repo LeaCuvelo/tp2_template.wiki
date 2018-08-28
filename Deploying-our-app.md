@@ -9,6 +9,10 @@ Is required install Git & Docker to proceed.
 ## Installation
 1. Clone the repo with the command or download the project
     * Clone: ```git clone https://github.com/LeaCuvelo/tp2_template.git```
+2. Initialize Docker in your pc.
+
+![Docker running on macOS](https://imgur.com/3PrUKO3)
+
 2. Config the .env file
     * Warning: if you change these vars, you must change it in the database.py file
 3. Open a terminal in the root directory
