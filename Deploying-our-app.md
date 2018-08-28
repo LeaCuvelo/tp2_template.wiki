@@ -6,7 +6,6 @@ Is required install Git & Docker to proceed.
 
 [Docker Installer](https://tuleap-documentation.readthedocs.io/en/latest/developer-guide/quick-start/install-docker.html)
 
-## Installation
 1. Clone the repo with the command or download the project
     * Clone: ```git clone https://github.com/LeaCuvelo/tp2_template.git```
 2. Initialize Docker in your pc.
