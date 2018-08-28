@@ -19,3 +19,4 @@ To undestand the flux and how the app works, here is a sketch of the comunicatio
 
 
 
+
