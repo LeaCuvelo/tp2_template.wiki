@@ -4,7 +4,12 @@ To undestand the flux and how the app works, here is a sketch of the comunicatio
 
 ![Flux of data acquirement](https://imgur.com/lCDh9pw)
 
-1. When the user start the app, the firs process which run in background is _process.py_, this process is in charge of create Samples every second and save in our DataBase
+1. When the user start the app, the firs process which run in background is _process.py_, this process is in charge of create Samples every second and save in our DataBase, the helper _DataBase.py_ provides all methods to interact with _samples.sql_, create the connection with the sql database and return the models serialized.
+   This is posible thanks to our controller _app.py_ which executes the controller of index.html
+2. The next step in our flux
+
+
+
 
 
 
