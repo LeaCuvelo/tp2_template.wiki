@@ -28,3 +28,7 @@ NOTE: If you want to close up the docker, run the following command: `docker-com
 Result:
 
 ![Closing Docker](https://imgur.com/CeEYpuf)
+
+4. Thats it, we had our app run localy, just open a browser and redirect to http://localhost:8888/
+
+![Running Meteorology Station](https://imgur.com/52jCUBk)
