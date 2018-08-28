@@ -13,11 +13,19 @@ Is required install Git & Docker to proceed.
 
 ![Docker running on macOS](https://imgur.com/3PrUKO3)
 
-2. Config the .env file
-    * Warning: if you change these vars, you must change it in the database.py file
 3. Open a terminal in the root directory
     * Build and run the containers
         * ```docker-compose up -d```
         * That's all to start the database server, phpmyadmin and the python server. You can check it through the command ```docker ps``` and you could see the containers up. Also, you can enter in http://localhost:8080 and you have to see the welcome page of phpmyadmin.
     * Check the project in http://localhost:8888
 
+
+![Open terminal and run Docker](https://imgur.com/Dr64Isv)
+
+![Running docker in background](https://imgur.com/BOXVP9d)
+
+NOTE: If you want to close up the docker, run the following command: `docker-compose kill`
+
+Result:
+
+![Closing Docker](https://imgur.com/CeEYpuf)
