@@ -19,7 +19,7 @@ Is required install Git & Docker to proceed.
     * Check the project in http://localhost:8888
 
 
-[[./Pictures_Wiki/docker1.png]]
+[[https://github.com/LeaCuvelo/tp2_template/Pictures_Wiki/docker1.png|alt=docker1]]
 
 
 ![Running docker in background](https://imgur.com/BOXVP9d)
