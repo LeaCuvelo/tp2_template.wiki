@@ -20,6 +20,8 @@ Is required install Git & Docker to proceed.
 
 
 [[Pictures_Wiki/docker1.png]]
+
+
 ![Running docker in background](https://imgur.com/BOXVP9d)
 
 NOTE: If you want to close up the docker, run the following command: `docker-compose kill`
