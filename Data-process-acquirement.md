@@ -4,7 +4,7 @@ To undestand the flux and how the app works, here is a sketch of the comunicatio
 
 ![Flux of data acquirement](https://github.com/LeaCuvelo/tp2_template/blob/master/Pictures_Wiki/app_flux.jpg)
 
-1. When the user start the app, the firs process which run in background is _process.py_, this process is in charge of create Samples every second and save in our DataBase, the helper _DataBase.py_ provides all methods to interact with _samples.sql_, create the connection with the sql database and return the models serialized.
+1. When the user start the app, the first process which run in background is _process.py_, this process is in charge of create Samples every second and save in our DataBase, the helper _DataBase.py_ provides all methods to interact with _samples.sql_, create the connection with the sql database and return the models serialized.
    This is posible thanks to our controller _app.py_ which executes the controller of index.html
 
 2. The next step in our flux is the interaction with the user, we can set up the frequency of refresh of the app (only the frequency of refresh, that means the requests which send to our server Flask-App.py- not the frequency of create samples and store in db, that frequency always is 1 second.
