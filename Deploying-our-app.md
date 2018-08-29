@@ -19,7 +19,7 @@ Is required install Git & Docker to proceed.
     * Check the project in http://localhost:8888
 
 
-[[Pictures_Wiki/docker1.png]]
+[[./Pictures_Wiki/docker1.png]]
 
 
 ![Running docker in background](https://imgur.com/BOXVP9d)
