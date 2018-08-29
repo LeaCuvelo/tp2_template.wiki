@@ -21,7 +21,7 @@ Is required install Git & Docker to proceed.
 ## Starting App from Docker
 ![Starting App fromTerminal](https://github.com/LeaCuvelo/tp2_template/blob/master/Pictures_Wiki/docker1.png)
 
-NOTE: If you want to close up the docker, run the following command: `docker-compose kill`
+NOTE: If you want to close the docker container, run the following command: `docker-compose kill`
 
 Result:
 
